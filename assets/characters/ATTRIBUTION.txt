@@ -1,0 +1,17 @@
+FrameFlow 角色素材库 v1.0  |  FrameFlow Character Library v1.0
+
+作者 / Attribution: 李俊祎（17lijunyi） · FrameFlow
+来源 / Source: https://github.com/17lijunyi/FrameFlow/releases/tag/characters-v1.0
+许可 / License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+本素材包中的 PNG 为 AI 生成的角色图片。就发布者有权许可的部分，你可以复制、分享、修改和商用。
+公开分享原图或改编作品时，请合理署名，注明来源，附上许可链接，并说明是否做过修改。
+示例：角色原图来自李俊祎《FrameFlow 角色素材库 v1.0》（来源见上），CC BY 4.0，已裁切。
+请按实际情况说明修改。许可不包含第三方的商标、肖像等权利，也不表示作者认可你的使用方式。
+完整许可条款见同目录下的 CC-BY-4.0.txt。FrameFlow 软件代码的 MIT 许可与本素材许可相互独立。
+
+These AI-generated PNGs are licensed under CC BY 4.0 to the extent of the licensor's rights.
+You may share and adapt them, including commercially. When sharing, give appropriate credit,
+link to the source and license, and indicate changes. Third-party rights, such as trademarks
+or personality rights, are not granted. No endorsement is implied. See CC-BY-4.0.txt.

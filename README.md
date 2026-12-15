@@ -2,10 +2,31 @@
   <img src="desktop/assets/frameflow-app-icon.png" width="112" alt="FrameFlow 眨眼场记板图标" />
   <h1>FrameFlow</h1>
   <p>从想法到成片，让创作保留控制。</p>
-  <p><a href="https://17lijunyi.github.io/projects/frameflow/">项目介绍</a> · <a href="#快速开始">快速开始</a> · <a href="LICENSE">MIT 许可</a></p>
+  <p><a href="https://17lijunyi.github.io/projects/frameflow/">项目介绍</a> · <a href="#角色素材下载">角色素材下载</a> · <a href="#快速开始">快速开始</a> · <a href="#许可">许可</a></p>
 </div>
 
 FrameFlow 是一个面向短片与故事创作的中文桌面工作室，将创作对话、剧本与分镜、逐镜生成和已有视频剪辑放在同一条流程里。可以从一句想法开始，也可以带着剧本、小说或视频素材进入，在每个环节检查、修改，再推进到成片。
+
+## 角色素材下载
+
+[![FrameFlow 角色素材库：44 组造型、1,345 张 PNG 原图，点击前往下载页](assets/characters/frameflow-character-library.jpg)](https://github.com/17lijunyi/FrameFlow/releases/tag/characters-v1.0)
+
+[预览全部 44 组造型](assets/characters/README.md) · [下载页](https://github.com/17lijunyi/FrameFlow/releases/tag/characters-v1.0) · [SHA-256 校验值](https://github.com/17lijunyi/FrameFlow/releases/download/characters-v1.0/SHA256SUMS.txt)
+
+点击下表的素材包名称即可下载。每个 ZIP 都能单独解压，无需安装 FrameFlow。八个 ZIP 合计 **1,345 张 AI 生成的 PNG 原图，约 2.29 GiB**。
+
+| 素材包 | 角色造型 | PNG 原图 | 下载大小 |
+| :--- | ---: | ---: | ---: |
+| [时尚写真 · 完整套图 · 第 1 部分 ↓](https://github.com/17lijunyi/FrameFlow/releases/download/characters-v1.0/FrameFlow-fashion-full-part1.zip) | 5 组 | 180 张 | 291.8 MiB |
+| [时尚写真 · 完整套图 · 第 2 部分 ↓](https://github.com/17lijunyi/FrameFlow/releases/download/characters-v1.0/FrameFlow-fashion-full-part2.zip) | 5 组 | 180 张 | 296.0 MiB |
+| [时尚写真 · 完整套图 · 第 3 部分 ↓](https://github.com/17lijunyi/FrameFlow/releases/download/characters-v1.0/FrameFlow-fashion-full-part3.zip) | 5 组 | 180 张 | 286.2 MiB |
+| [时尚写真 · 部分套图 ↓](https://github.com/17lijunyi/FrameFlow/releases/download/characters-v1.0/FrameFlow-fashion-selection.zip) | 18 组 | 409 张 | 748.5 MiB |
+| [运动生活 ↓](https://github.com/17lijunyi/FrameFlow/releases/download/characters-v1.0/FrameFlow-active.zip) | 2 组 | 72 张 | 135.0 MiB |
+| [都市职业 ↓](https://github.com/17lijunyi/FrameFlow/releases/download/characters-v1.0/FrameFlow-urban.zip) | 3 组 | 108 张 | 187.3 MiB |
+| [户外探索 ↓](https://github.com/17lijunyi/FrameFlow/releases/download/characters-v1.0/FrameFlow-adventure.zip) | 4 组 | 144 张 | 262.7 MiB |
+| [英雄科幻 ↓](https://github.com/17lijunyi/FrameFlow/releases/download/characters-v1.0/FrameFlow-fantasy.zip) | 2 组 | 72 张 | 137.5 MiB |
+
+其中 26 组各有 36 张，涵盖全身多视角、剪影、表情、微表情、头部角度、肖像、姿态、服饰和手部动作。这 26 组里，15 组「时尚写真」按五组分装为三个独立 ZIP，其余 18 组收录在「时尚写真 · 部分套图」中，每组 6–35 张。
 
 ## 创作思路
 
@@ -104,6 +125,8 @@ npm --prefix web run build
 
 ## 许可
 
-使用 [MIT 许可](LICENSE)。部分底层视频工作流沿用 [HKUDS/ViMax](https://github.com/HKUDS/ViMax)，原版权与许可声明保留在仓库中；详见 [NOTICE](NOTICE)。
+**角色图片**：在发布者有权许可的范围内，原图与角色预览图使用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。可分享、修改和商用，公开使用时请署名、附来源与许可链接并注明修改。见[署名说明](assets/characters/ATTRIBUTION.txt)。
+
+**软件代码**：使用 [MIT 许可](LICENSE)。部分底层视频工作流沿用 [HKUDS/ViMax](https://github.com/HKUDS/ViMax)，原版权与许可声明保留在仓库中；详见 [NOTICE](NOTICE)。
 
 作者：[李俊祎](https://17lijunyi.github.io/)。
